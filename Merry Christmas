@@ -1,0 +1,95 @@
+index.html       ← your main page
+style.css        ← your design
+script.js        ← your buttons / interactions
+hero.jpg         ← first 19:6 landscape photo
+us.jpg           ← photo of you two
+me.jpg           ← photo of you
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Merry Christmas, Achi 🎄</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- 1. HERO -->
+  <section class="hero">
+    <img src="hero.jpg" alt="Merry Christmas">
+    <h1>Merry Christmas, Achi. 🎄☃️</h1>
+  </section>
+
+  <!-- 2–3. LETTER -->
+  <section class="section letter">
+    <p>
+      Merry Christmas, misis ko.<br><br>
+      I’m so grateful to have you. You completed my year in a way I didn’t even know I was missing. Out of everyone I met this year, you were the best thing that happened to me, and I’m genuinely happy that I get to spend this holiday with you—even in the way we can, even in the quiet moments.<br><br>
+
+      I know we didn’t talk much this December because of circumstances, and I want you to know this clearly—okay lang po sa akin. You never have to feel sorry or guilty for making me wait. I’ve said this so many times because I mean it every time: you are worth waiting for. I’m happy, truly.<br><br>
+
+      I’m still courting you, and I’ll be honest—it isn’t easy. There are moments when it gets hard, when I have to sit with my patience and trust it. But none of that ever made me think of giving up. I don’t enter someone’s life just to leave when things get inconvenient. That’s not who I am, and that will never be how I love you.<br><br>
+
+      I didn’t know what gift could ever match what I feel, so I made this instead. I stayed up all night coding, trying to create something that could hold even a small part of what’s in my heart. Simple greetings didn’t feel enough. I’ve told you this before—I know many ways to make you feel loved, and one thing I’m proud of is my consistency. I’ll keep showing you, in quiet ways and big efforts, just how much I’m willing to do for you.<br><br>
+
+      Achi, you are the best thing that ever happened to me this year. Meeting you felt like a beginning I didn’t expect, and somehow, I know you’ll also be the end of it—the kind of end that feels like home. Ikaw ang simula at dulo.<br><br>
+
+      I don’t ask for more from life, maybe just more time with you. Not because I want you to change—but because I want you. I need you. I want you deeply. I love you in a way that feels steady, intentional, and real.<br><br>
+
+      God was gentle with me this year by letting us happen. After all my almosts, you became my finally. Because you happened. Because we happened.<br><br>
+
+      I love you more than words could ever say, Achiaa.
+    </p>
+  </section>
+
+  <!-- 4. SONG -->
+  <section class="section center">
+    <p class="soft">this is how I feel</p>
+    <button id="musicBtn">Play Music 🎶</button>
+    <audio id="music" src="music.mp3"></audio>
+  </section>
+
+  <!-- 5. US PHOTO -->
+  <section class="section center">
+    <img src="us.jpg" class="photo">
+    <p class="caption">
+      — I am so grateful to have you in my life. I feel blessed in so many ways.
+    </p>
+  </section>
+
+  <!-- 6. SHORT TEXT -->
+  <section class="section center">
+    <p>
+      I hope I am able to convey exactly how I feel.
+      But I can’t, so ahahaha I love you.
+    </p>
+  </section>
+
+  <!-- 7. GIFT -->
+  <section class="section center">
+    <p class="soft">your gift is me</p>
+    <img src="me.jpg" class="photo">
+  </section>
+
+  <!-- LAST -->
+  <section class="section end">
+    <h2>Merry Christmas, I love you.</h2>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+// MUSIC PLAY BUTTON
+const music = document.getElementById("music");
+const musicBtn = document.getElementById("musicBtn");
+
+musicBtn.addEventListener("click", () => {
+  if (music.paused) {
+    music.play();
+    musicBtn.textContent = "Pause Music ⏸";
+  } else {
+    music.pause();
+    musicBtn.textContent = "Play Music 🎶";
+  }
+});
